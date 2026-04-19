@@ -1,70 +1,128 @@
-# Getting Started with Create React App
+# 🚀 Interview Prep App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern **React-based Interview Preparation App** designed to help users practice technical and HR interview questions with a real-time experience.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🌟 Features
 
-### `npm start`
+* 🔍 Search questions by keywords
+* 🎯 Filter by category (React, JS, HR)
+* 🧠 Practice Mode for focused learning
+* ⏱️ 30-second timer per question
+* ⚠️ "Time’s Up" warning with auto-next
+* ✍️ Answer input system
+* ⭐ Score tracking & accuracy calculation
+* 🌙 Dark Mode support
+* 📊 Progress tracking
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Tech Stack
 
-### `npm test`
+* React JS (Hooks)
+* JavaScript (ES6+)
+* CSS
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 📂 Project Structure
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```
+src/
+ ├── components/
+ │     ├── Filter.js
+ │     ├── QuestionCard.js
+ │     ├── QuestionList.js
+ │     ├── Progress.js
+ │     └── SearchBar.js
+ ├── data/
+ │     └── questions.js
+ ├── App.js
+ ├── App.css
+ └── index.js
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🚀 Getting Started
 
-### `npm run eject`
+### 1️⃣ Clone the repository
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+git clone https://github.com/your-username/interview-prep-app.git
+cd interview-prep-app
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 2️⃣ Install dependencies
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+npm install
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 3️⃣ Run the app
 
-## Learn More
+```bash
+npm start
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+App will run at:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```
+http://localhost:3000
+```
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🎮 How to Use
 
-### Analyzing the Bundle Size
+1. Click **Start Practice**
+2. Read the question
+3. Type your answer
+4. Submit before timer ends
+5. Check score and accuracy
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 📊 Example Features
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+* Timer resets every question
+* Score updates automatically
+* Accuracy = correct / attempted
+* Auto next question after timeout
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 💡 Future Improvements
 
-### Deployment
+* 📊 Charts for performance analysis
+* ⭐ Bookmark questions
+* 🔐 User login system
+* 🌐 Backend integration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+## 🧾 Resume Description
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+> Built an advanced Interview Preparation App using React with practice mode, timer-based simulation, scoring system, performance analytics, and dark mode UI.
+
+---
+
+
+## 🤝 Contributing
+
+Feel free to fork this project and improve it.
+
+---
+
+## 📄 License
+
+This project is open-source and free to use.
+
+---
+
+## 🙌 Author
+
+Sakshi Budhe
+GitHub: https://github.com/Sakshi-Budhe
+
